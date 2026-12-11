@@ -2,9 +2,9 @@
 This was a team project from 2024 that I recently rebuilt from scratch and expanded, to sharpen my skills and document the process. This is a virtual business network that I built in VirtualBox to practice Active Directory administration and Tier 1 / Tier 2 IT support.
 
 ## 📍 Navigation
-- [Setup guide](docs/setup.md)
+- [Setup guide](docs/Setup.md)
  
-- [Troubleshooting scenarios](docs/scenarios.md)
+- [Troubleshooting scenarios](docs/Troubleshooting.md)
 
 ## 🎯 What I Practice Here
 
